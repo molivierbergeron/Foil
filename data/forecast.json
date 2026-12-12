@@ -1,19 +1,11 @@
 {
- "genere_le": "2026-12-11T02:53+00:00",
+ "genere_le": "2026-12-12T02:41+00:00",
  "spot": {
   "latitude": 46.3123,
   "longitude": -73.3638
  },
  "unites": "noeuds",
  "verdicts_ensemble": {
-  "2026-12-10": {
-   "go": false,
-   "blocs": {
-    "matin": false,
-    "midi": false,
-    "apres_midi": false
-   }
-  },
   "2026-12-11": {
    "go": false,
    "blocs": {
@@ -49,12 +41,20 @@
   "2026-12-15": {
    "go": true,
    "blocs": {
-    "matin": false,
+    "matin": true,
     "midi": true,
     "apres_midi": true
    }
   },
   "2026-12-16": {
+   "go": true,
+   "blocs": {
+    "matin": false,
+    "midi": false,
+    "apres_midi": true
+   }
+  },
+  "2026-12-17": {
    "go": false,
    "blocs": {
     "matin": false,
@@ -62,7 +62,7 @@
     "apres_midi": false
    }
   },
-  "2026-12-17": {
+  "2026-12-18": {
    "go": false,
    "blocs": {
     "matin": false,
