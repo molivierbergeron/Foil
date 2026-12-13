@@ -32,7 +32,7 @@ Keep it under 12 lines. Leave out empty sections. A quick answer to a simple que
 ```
 WHERE WE ARE     product > area > current state, in a few words
 DECIDE NOW       only make-or-break decisions, each with its options
-PRESS PLAY       1. the single next action   (who, effort, what it unlocks)
+TO DO            1. the single next action   (who, effort, what it unlocks)
                  2. then: ...
 DECIDED FOR YOU  one line per choice made on his behalf
 PARKED           what is waiting, and on whom
