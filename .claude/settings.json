@@ -1,16 +1,3 @@
 {
-  "outputStyle": "Pilot",
-  "hooks": {
-    "SessionStart": [
-      {
-        "matcher": "startup",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/load-status.sh"
-          }
-        ]
-      }
-    ]
-  }
+  "outputStyle": "Pilot"
 }
